@@ -1,7 +1,14 @@
+---
+updated: 2026-03-18
+updated_at: 2026-03-18-104507
+revision: 2
+status: implemented
+---
+
 # PLAN-체험프로그램페이지
 
 ## 문서 정보
-- 상태: draft
+- 상태: implemented
 - 목적: `SPEC-체험프로그램페이지`를 Next.js + TypeScript 기준으로 실제 구현 가능한 작업 단위, 컴포넌트 구조, 데이터 흐름, 시각 위계 계획으로 변환한다.
 - 기준 문서
   - `docs/plans/PLAN-프론트엔드-아키텍처.md`
@@ -285,12 +292,12 @@ page.tsx
 - description: `수달과 수영`, `기본 교감 체험`, `예약 안내`를 핵심 키워드로 요약
 
 ## 13. 구현 순서
-1. 프로그램 페이지 뷰모델 타입 정의
-2. CMS 가격/링크 매핑 구조 설계
-3. Promo Hero와 Program Overview 구현 계획 확정
-4. Special Experience 섹션 구현 계획 확정
-5. 비교/예약/주의사항/FAQ 구조 확정
-6. 하단 CTA와 fallback 문구 확정
+1. [x] 프로그램 페이지 뷰모델 타입 정의
+2. [x] CMS 가격/링크 매핑 구조 설계
+3. [x] Promo Hero와 Program Overview 구현 계획 확정
+4. [x] Special Experience 섹션 구현 계획 확정
+5. [x] 비교/예약/주의사항/FAQ 구조 확정
+6. [x] 하단 CTA와 fallback 문구 확정
 
 ## 14. 검증 체크리스트
 - [ ] `수달과 수영` 섹션이 최상위 시각 위계를 유지하는지
