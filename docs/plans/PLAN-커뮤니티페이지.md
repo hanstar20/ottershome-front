@@ -1,7 +1,14 @@
+---
+updated: 2026-03-18
+updated_at: 2026-03-18-113705
+revision: 2
+status: implemented
+---
+
 # PLAN-커뮤니티페이지
 
 ## 문서 정보
-- 상태: draft
+- 상태: implemented
 - 목적: `SPEC-커뮤니티페이지`를 Next.js + TypeScript 기준으로 실제 구현 가능한 작업 단위, 컴포넌트 구조, 데이터 흐름, 콘텐츠 위계 계획으로 변환한다.
 - 기준 문서
   - `docs/plans/PLAN-프론트엔드-아키텍처.md`
@@ -301,11 +308,11 @@ page.tsx
   - 공지 제목 기반 동적 metadata 생성 가능 구조로 설계
 
 ## 13. 구현 순서
-1. 커뮤니티 도메인 타입 정의
-2. 미디어/공지 뷰모델 매퍼 설계
-3. 미디어 페이지 컨테이너와 그리드 계획 확정
-4. 공지 목록/상세 구조 확정
-5. pinned notice와 bottom CTA fallback 규칙 확정
+1. [x] 커뮤니티 도메인 타입 정의
+2. [x] 미디어/공지 뷰모델 매퍼 설계
+3. [x] 미디어 페이지 컨테이너와 그리드 계획 확정
+4. [x] 공지 목록/상세 구조 확정
+5. [x] pinned notice와 bottom CTA fallback 규칙 확정
 
 ## 14. 검증 체크리스트
 - [ ] 미디어와 공지가 서로 다른 탐색 리듬을 유지하는지

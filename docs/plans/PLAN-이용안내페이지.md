@@ -1,7 +1,14 @@
+---
+updated: 2026-03-18
+updated_at: 2026-03-18-112031
+revision: 2
+status: implemented
+---
+
 # PLAN-이용안내페이지
 
 ## 문서 정보
-- 상태: draft
+- 상태: implemented
 - 목적: `SPEC-이용안내페이지`를 Next.js + TypeScript 기준으로 실제 구현 가능한 작업 단위, 컴포넌트 구조, 데이터 흐름, 정보 위계 계획으로 변환한다.
 - 기준 문서
   - `docs/plans/PLAN-프론트엔드-아키텍처.md`
@@ -278,11 +285,11 @@ page.tsx
 - description: `운영시간`, `요금`, `오시는 길`, `FAQ`, `예약 안내` 중심 요약
 
 ## 13. 구현 순서
-1. 이용 안내 페이지 뷰모델 타입 정의
-2. CMS 데이터 매핑 구조 설계
-3. Quick Info / Pricing / Hours 섹션 구조 확정
-4. Location / VisitorRules / FAQ 계획 확정
-5. Bottom CTA와 fallback 문구 확정
+1. [x] 이용 안내 페이지 뷰모델 타입 정의
+2. [x] CMS 데이터 매핑 구조 설계
+3. [x] Quick Info / Pricing / Hours 섹션 구조 확정
+4. [x] Location / VisitorRules / FAQ 계획 확정
+5. [x] Bottom CTA와 fallback 문구 확정
 
 ## 14. 검증 체크리스트
 - [ ] Quick Info 카드가 첫 스크롤에서 잘 읽히는지
