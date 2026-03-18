@@ -1,7 +1,14 @@
+---
+updated: 2026-03-18
+updated_at: 2026-03-18-135412
+revision: 2
+status: implemented
+---
+
 # PLAN-소개페이지
 
 ## 문서 정보
-- 상태: draft
+- 상태: implemented
 - 목적: `SPEC-소개페이지`를 Next.js + TypeScript 기준으로 실제 구현 가능한 작업 단위, 서사 구조, 신뢰 형성 요소, 데이터 흐름 계획으로 변환한다.
 - 기준 문서
   - `docs/plans/PLAN-프론트엔드-아키텍처.md`
@@ -246,11 +253,11 @@ page.tsx
   - 브랜드 철학, 운영자/사육사 소개, 동물복지 원칙이 드러나는 요약으로 구성
 
 ## 13. 구현 순서
-1. 소개 페이지 타입 정의
-2. 코드 고정 콘텐츠 구조 설계
-3. Story / Promises / Team 섹션 구조 확정
-4. Care / Bottom CTA 구성 확정
-5. 사진 누락/fallback 규칙 확정
+1. [x] 소개 페이지 타입 정의
+2. [x] 코드 고정 콘텐츠 구조 설계
+3. [x] Story / Promises / Team 섹션 구조 확정
+4. [x] Care / Bottom CTA 구성 확정
+5. [x] 사진 누락/fallback 규칙 확정
 
 ## 14. 검증 체크리스트
 - [ ] 소개 페이지가 메인/프로그램보다 차분한 정보 톤을 유지하는지
